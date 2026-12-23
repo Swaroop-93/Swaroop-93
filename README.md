@@ -1,16 +1,88 @@
-## Hi there 👋
+Hey there! 👋 I'm Jyothi Swaroop
 
-<!--
-**Swaroop-93/Swaroop-93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring DevOps Engineer | Cloud Computing | Automation | CI/CD
 
-Here are some ideas to get you started:
+I’m passionate about building, automating, and improving infrastructure through modern DevOps and cloud technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on gaining hands-on experience with cloud infrastructure, containerization, orchestration, CI/CD automation, and GitOps by building practical projects and solving real-world engineering challenges.
+
+---
+
+🚀 About Me
+
+- ☁️ Exploring cloud infrastructure and AWS services.
+- ⚙️ Building automated CI/CD pipelines and deployment workflows.
+- 🐳 Working with Docker and Kubernetes.
+- 🔄 Exploring GitOps practices using Argo CD.
+- 📊 Implementing monitoring and infrastructure reliability solutions.
+- 🎯 Continuously learning, experimenting, and building through hands-on projects.
+
+---
+
+🛠️ Tech Stack & Tools
+
+Cloud & Infrastructure
+
+AWS · Terraform · Linux
+
+DevOps & CI/CD
+
+Jenkins · Docker · Kubernetes · Git · GitHub
+
+GitOps & Monitoring
+
+Argo CD · Prometheus · Grafana · Alertmanager
+
+Programming & Scripting
+
+Python · Bash · C
+
+---
+
+💻 Featured Projects
+
+01. Self-Healing Infrastructure
+
+An infrastructure monitoring and automated recovery project designed to improve service reliability and reduce manual intervention.
+
+Technologies: AWS · Docker · Prometheus · Alertmanager · Python Flask · Ansible · Linux
+
+🔗 "Explore Project" (https://github.com/Swaroop-93/self-healing-infrastructure)
+
+02. GitOps-Based Kubernetes Deployment
+
+A practical implementation of GitOps principles using Argo CD to manage and synchronize Kubernetes application deployments through Git.
+
+Technologies: Kubernetes · Argo CD · Git · Docker · YAML
+
+🔗 "Explore Project" (https://github.com/Swaroop-93/gitops-argocd-project)
+
+---
+
+📚 Currently Learning
+
+- Advanced AWS infrastructure and cloud services
+- Kubernetes deployment strategies and orchestration
+- Infrastructure as Code with Terraform
+- CI/CD pipeline optimization
+- GitOps and automated infrastructure management
+- Monitoring, alerting, and system reliability
+
+---
+
+📈 My Approach
+
+I believe the best way to learn technology is by building something with it.
+
+My focus is on understanding how tools work together, implementing practical solutions, troubleshooting challenges, and continuously improving my engineering skills.
+
+---
+
+🤝 Let's Connect
+
+I'm open to connecting with engineers, developers, recruiters, and professionals in the IT community.
+
+- 💼 LinkedIn: "Jyothi Swaroop" (https://www.linkedin.com/in/jyothi-swaroop-makina-3a158a35b)
+- 🐙 GitHub: "Swaroop-93" (https://github.com/Swaroop-93)
+
+Build. Automate. Deploy. Improve. 🚀

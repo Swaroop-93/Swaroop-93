@@ -26,23 +26,31 @@ Currently focused on gaining hands-on experience with cloud infrastructure, cont
 
 ---
 
-🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack & Tools
 
-Cloud & Infrastructure
+### ☁️ Cloud & Infrastructure
 
-AWS · Terraform · Linux
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,terraform,linux" />
+</p>
 
-DevOps & CI/CD
+### ⚙️ DevOps & CI/CD
 
-Jenkins · Docker · Kubernetes · Git · GitHub
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,git,github" />
+</p>
 
-GitOps & Monitoring
+### 📊 Monitoring & GitOps
 
-Argo CD · Prometheus · Grafana · Alertmanager
+<p>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,ansible" />
+</p>
 
-Programming & Scripting
+### 💻 Programming & Scripting
 
-Python · Bash · C
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash,c" />
+</p>
 
 ---
 

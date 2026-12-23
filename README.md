@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="./github-banner.png"
+       alt="Jyothi Swaroop - Aspiring DevOps Engineer"
+       width="100%">
+</p>
+
+---
 Hey there! 👋 I'm Jyothi Swaroop
 
 Aspiring DevOps Engineer | Cloud Computing | Automation | CI/CD
